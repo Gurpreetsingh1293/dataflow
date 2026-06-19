@@ -1,0 +1,41 @@
+# DataFlow Framework V2 Plan
+
+Wow, V1 is a wrap, and you've already got a fully functional tool. Adding Excel and PDF support is exactly what transforms a neat hobby project into a "real" tool that developers will love.
+
+Here is the exact step-by-step roadmap to build V2 without breaking anything we just accomplished.
+
+## Proposed Changes
+
+### Step 1: Update `pom.xml`
+- **[MODIFY]** [pom.xml](file:///c:/Users/Mark/Desktop/my%20framework/pom.xml)
+  - *What we are doing:* We need to import the heavy-lifter libraries. Apache POI handles `.xlsx` files, Apache PDFBox handles reading PDFs, and iText handles generating beautiful PDFs.
+
+### Step 2: Excel Reader
+- **[NEW]** `src/main/java/com/dataflow/ExcelReader.java`
+- *What we are doing:* A class that uses Apache POI to open an `.xlsx` file, iterate through the first sheet, grab the headers from row 0, and pull the rest into our trusty `DataTable` format.
+
+### Step 3: PDF Reader
+- **[NEW]** `src/main/java/com/dataflow/PdfReader.java`
+- *What we are doing:* PDF reading is tricky because PDFs are meant for printing, not structured data. We'll use PDFBox to extract the text, and write a simple heuristic (like splitting by lines and tabs) to parse it into our `DataTable`.
+
+### Step 4: Excel Writer
+- **[NEW]** `src/main/java/com/dataflow/ExcelWriter.java`
+- *What we are doing:* The reverse of Step 2. We'll create a new POI Workbook, populate the header row, fill in the data rows, and save it out as `.xlsx`.
+
+### Step 5: PDF Writer
+- **[NEW]** `src/main/java/com/dataflow/PdfWriter.java`
+- *What we are doing:* We'll use iText to generate a clean PDF document with a proper Table structure, looping through our `DataTable` to fill the cells.
+
+### Step 6: Update the Pipeline API & CLI
+- **[MODIFY]** [DataTable.java](file:///c:/Users/Mark/Desktop/my%20framework/src/main/java/com/dataflow/DataTable.java)
+- **[MODIFY]** [DataFlowCli.java](file:///c:/Users/Mark/Desktop/my%20framework/src/main/java/com/dataflow/cli/DataFlowCli.java)
+- *What we are doing:* We'll update the `exportTo` method inside `DataTable` to route `.xlsx` and `.pdf` requests to our new Writers. We will also update the Picocli file so users can pass in those file extensions from the terminal!
+
+### Step 7: End-to-End Example
+- **[MODIFY]** [Main.java](file:///c:/Users/Mark/Desktop/my%20framework/src/main/java/com/dataflow/Main.java)
+- *What we are doing:* We'll write a new test case where we read from Excel, apply our same old `filter()`, and save the result as a PDF!
+
+## User Review Required
+
+> [!IMPORTANT]  
+> Please review this V2 roadmap! If everything looks good, approve this plan, and I'll jump straight into **Step 1** by updating your `pom.xml` with our new libraries.

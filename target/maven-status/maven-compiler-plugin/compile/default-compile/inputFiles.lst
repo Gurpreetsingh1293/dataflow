@@ -1,0 +1,17 @@
+C:\Users\Mark\Desktop\my framework\src\main\java\com\dataflow\cli\DataFlowCLI.java
+C:\Users\Mark\Desktop\my framework\src\main\java\com\dataflow\core\DataFlow.java
+C:\Users\Mark\Desktop\my framework\src\main\java\com\dataflow\core\DataTable.java
+C:\Users\Mark\Desktop\my framework\src\main\java\com\dataflow\deps\Dependency.java
+C:\Users\Mark\Desktop\my framework\src\main\java\com\dataflow\deps\DependencyChecker.java
+C:\Users\Mark\Desktop\my framework\src\main\java\com\dataflow\deps\MavenCentralClient.java
+C:\Users\Mark\Desktop\my framework\src\main\java\com\dataflow\deps\PomParser.java
+C:\Users\Mark\Desktop\my framework\src\main\java\com\dataflow\deps\PomUpdater.java
+C:\Users\Mark\Desktop\my framework\src\main\java\com\dataflow\pipeline\Pipeline.java
+C:\Users\Mark\Desktop\my framework\src\main\java\com\dataflow\readers\CsvReader.java
+C:\Users\Mark\Desktop\my framework\src\main\java\com\dataflow\readers\ExcelReader.java
+C:\Users\Mark\Desktop\my framework\src\main\java\com\dataflow\readers\JsonReader.java
+C:\Users\Mark\Desktop\my framework\src\main\java\com\dataflow\readers\PdfReader.java
+C:\Users\Mark\Desktop\my framework\src\main\java\com\dataflow\writers\CsvWriter.java
+C:\Users\Mark\Desktop\my framework\src\main\java\com\dataflow\writers\ExcelWriter.java
+C:\Users\Mark\Desktop\my framework\src\main\java\com\dataflow\writers\JsonWriter.java
+C:\Users\Mark\Desktop\my framework\src\main\java\com\dataflow\writers\PdfWriter.java

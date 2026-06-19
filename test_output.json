@@ -1,0 +1,9 @@
+[ {
+  "Role" : "Developer",
+  "Age" : "30",
+  "Name" : "ALICE"
+}, {
+  "Role" : "Developer",
+  "Age" : "28",
+  "Name" : "DIANA"
+} ]

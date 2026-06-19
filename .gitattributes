@@ -1,0 +1,15 @@
+# Handle line endings automatically
+* text=auto
+
+# Force these files to always use LF
+*.java text eol=lf
+*.xml text eol=lf
+*.md text eol=lf
+*.csv text eol=lf
+*.json text eol=lf
+
+# Binary files — don't touch line endings
+*.jar binary
+*.class binary
+*.png binary
+*.pdf binary
